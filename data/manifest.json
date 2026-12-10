@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T19:48:16+08:00",
+  "updated_at": "2026-12-10T09:04:27+08:00",
   "latest_trade_date": "2026-12-09",
   "datasets": {
     "etf_list": {
@@ -161,7 +161,7 @@
           "year": 2026,
           "path": "data/etf_daily/2026.parquet",
           "rows": 331976,
-          "bytes": 8158585
+          "bytes": 8158587
         }
       ]
     }
