@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T01:26:20+08:00",
-  "latest_trade_date": "2026-12-24",
+  "updated_at": "2026-12-25T14:39:58+08:00",
+  "latest_trade_date": "2026-12-25",
   "datasets": {
     "etf_list": {
       "path": "data/etf_list.parquet",
@@ -14,10 +14,10 @@
         "last_price",
         "change_pct"
       ],
-      "bytes": 52835
+      "bytes": 53103
     },
     "etf_daily": {
-      "rows": 1677460,
+      "rows": 1679035,
       "columns": [
         "ts_code",
         "trade_date",
@@ -160,8 +160,8 @@
         {
           "year": 2026,
           "path": "data/etf_daily/2026.parquet",
-          "rows": 347667,
-          "bytes": 8485254
+          "rows": 349242,
+          "bytes": 8519138
         }
       ]
     }
